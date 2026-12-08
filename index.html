@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#01050d">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; img-src 'none'; font-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'; manifest-src 'none'">
+  <meta name="description" content="A fictional, fifty-second NEBULA demonstration. Simulated data only, with no live connections.">
+  <title>NEBULA — Ambient Mission Control · Demo</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="demo-badge" role="note"><span class="badge-dot" aria-hidden="true"></span><strong>DEMO / SIMULATED DATA</strong><span>NO LIVE CONNECTIONS</span></div>
+  <main>
+    <header class="masthead">
+      <div><p class="eyebrow">AN AMBIENT SYSTEM PORTRAIT</p><h1>NEBULA</h1></div>
+      <div class="intro"><p class="subtitle">Ambient Mission Control</p><p>A fictional work cycle, in fifty seconds.</p></div>
+    </header>
+    <section aria-label="Simulated mission control display">
+      <div class="stage-meta"><span>01 / SYSTEM OVERVIEW</span><span>PRELOADED SYNTHETIC HISTORY + DEMO EVENTS</span></div>
+      <div id="stage-container" role="img" aria-label="Decorative system illustration with fictional instruments. The current state is described below.">
+        <div id="stage"><canvas id="universe" aria-hidden="true"></canvas><canvas id="instruments" aria-hidden="true"></canvas></div>
+        <div id="visual-fallback" hidden><strong>Core visual unavailable</strong><span>This browser cannot display WebGL.<br>The scenario and controls still work.</span></div>
+      </div>
+      <p id="fallback-note" class="history-note" role="status" hidden>Core visual unavailable: this browser cannot display WebGL. The fictional instruments, captions and controls remain available.</p>
+      <p class="history-note">Preloaded synthetic history: the 15-minute and 10-minute windows are authored context, not time measured during this 50-second story. Every number is fictional.</p>
+    </section>
+    <section class="story" aria-label="Scenario and playback">
+      <div class="caption" aria-live="polite" aria-atomic="true"><p class="eyebrow" id="scene-number">SCENE 01 / 07</p><h2 id="scene-title">A quiet overview</h2><p id="scene-caption">Three fictional agents are ready. The display is calm while no runs are active.</p></div>
+      <div class="playback">
+        <div class="transport"><button id="play" type="button">Pause</button><button id="replay" type="button">Replay</button><button id="unavailable" type="button" aria-pressed="false">Unavailable scene</button><output id="elapsed" aria-label="Elapsed demo time">00.0 / 50s</output></div>
+        <label class="scrub-label" for="position">Demo timeline <span id="playback-state">Playing</span></label>
+        <input id="position" type="range" min="0" max="50" step="0.1" value="0" aria-label="Seek through the fictional scenario">
+        <div class="readouts" aria-label="Current fictional state"><span>RUNS <strong id="runs">0</strong></span><span>QUEUE <strong id="queue">0</strong></span><span>MEMORY <strong id="memory">Healthy</strong></span></div>
+      </div>
+    </section>
+    <nav id="scenes" aria-label="Jump to a scene"></nav>
+    <footer><p><span class="legend-fault">× Fault</span> = confirmed component failure. <span class="legend-unavailable">◌ Unavailable</span> = no observation; “—” means unknown, never zero.</p><p>Core movement is a decorative system illustration. It does not depict model reasoning. <span id="motion-note"></span></p></footer>
+  </main>
+  <script type="module" src="./demo.mjs"></script>
+</body>
+</html>
